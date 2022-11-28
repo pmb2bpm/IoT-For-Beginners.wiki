@@ -1,4 +1,4 @@
-## Search the web for details of a project that interests you, ideally one close to where you live. Explain the upsides and the downsides of the project, such as what benefit comes from it, any problems it causes and how privacy is taken into consideration.
+Search the web for details of a project that interests you, ideally one close to where you live. Explain the upsides and the downsides of the project, such as what benefit comes from it, any problems it causes and how privacy is taken into consideration.
 [Sydney train drivers and guards to get sub second alerts](https://www.iothub.com.au/news/sydney-train-drivers-and-guards-to-get-sub-second-iot-alerts-525106)
 
 ## Upsides
